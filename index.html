@@ -3,13 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>פרויקטי AI — מינהל גמלאות | ביטוח לאומי</title>
-<meta name="description" content="כלים דיגיטליים מבוססי AI לשיפור מיצוי זכויות ושירות אזרח — מינהל גמלאות, ביטוח לאומי">
-<meta name="author" content="אביעד יצחקי, מוביל AI מינהל גמלאות">
+<title>פרויקטים | אביעד יצחקי - שדרוג מערכת ההפעלה הלאומית</title>
+<meta name="description" content="ארבעה מהלכי דגל ו-17 פרויקטי AI ודיגיטל לשיפור השירות לאזרח ומיצוי הזכויות. אתר אישי, לא אתר רשמי.">
+<meta name="author" content="אביעד יצחקי">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0F2640"><script>document.documentElement.className="js"</script>
 <style>
-:root{--primary:#1B3A5C;--secondary:#2A5A8C;--accent:#E8A020;--light:#F0F4F8;--white:#FFF;--text:#1A2332;--muted:#6B7A8D;--success:#1A7A4E;--danger:#C0392B;--warning:#CC7A00}
+@font-face{font-family:Heebo;src:url(fonts/hb-la.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Heebo;src:url(fonts/hb-he.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0590-05FF,U+20AA,U+FB1D-FB4F}
+@font-face{font-family:Assistant;src:url(fonts/as-la.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Assistant;src:url(fonts/as-he.woff2) format("woff2");font-weight:300 700;font-display:swap;unicode-range:U+0590-05FF,U+20AA,U+FB1D-FB4F}
+:root{--mva:#F2B544;--primary:#1B3A5C;--secondary:#2A5A8C;--accent:#E8A020;--light:#F0F4F8;--white:#FFF;--text:#1A2332;--muted:#6B7A8D;--success:#1A7A4E;--danger:#C0392B;--warning:#CC7A00}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Heebo',Arial,sans-serif;background:var(--light);color:var(--text);direction:rtl;min-height:100vh}
 html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
@@ -48,7 +52,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
 .stat-live .stat-value{color:#7DFFB5}
 
 /* === Section Headers === */
-.section-header{display:flex;align-items:center;gap:12px;margin-bottom:24px;margin-top:16px;opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.section-header{display:flex;align-items:center;gap:12px;margin-bottom:24px;margin-top:16px;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
 .section-header.visible{opacity:1;transform:translateY(0)}
 .section-title{font-size:22px;font-weight:800;color:var(--primary);padding-bottom:8px;border-bottom:3px solid var(--accent);display:inline-block}
 .section-count{font-size:13px;color:var(--muted);font-weight:500}
@@ -57,7 +61,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
 .projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px;margin-bottom:48px}
 
 /* === Project Card === */
-.project-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 16px rgba(27,58,92,.07);border:1.5px solid #E0E8F0;transition:transform .3s cubic-bezier(.4,0,.2,1),box-shadow .3s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;opacity:0;transform:translateY(24px)}
+.project-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 16px rgba(27,58,92,.07);border:1.5px solid #E0E8F0;transition:transform .3s cubic-bezier(.4,0,.2,1),box-shadow .3s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;transform:translateY(24px)}
 .project-card.visible{opacity:1;transform:translateY(0);transition:opacity .45s ease,transform .45s cubic-bezier(.4,0,.2,1)}
 .project-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(27,58,92,.14)}
 .card-header{background:linear-gradient(135deg,var(--primary) 0%,#244B6E 100%);padding:22px 24px;color:#fff;position:relative}
@@ -104,7 +108,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
 .btn-live:hover{background:linear-gradient(135deg,#C0EDDA,#A8E0C0)}
 
 /* === Achievements === */
-.achievements-section{background:linear-gradient(135deg,#0F2640 0%,var(--primary) 50%,#244B6E 100%);border-radius:18px;padding:40px 36px;margin-bottom:48px;position:relative;overflow:hidden;opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.achievements-section{background:linear-gradient(135deg,#0F2640 0%,var(--primary) 50%,#244B6E 100%);border-radius:18px;padding:40px 36px;margin-bottom:48px;position:relative;overflow:hidden;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
 .achievements-section.visible{opacity:1;transform:translateY(0)}
 .achievements-section::before{content:'';position:absolute;top:-50%;left:-20%;width:80%;height:200%;background:radial-gradient(ellipse,rgba(232,160,32,.08),transparent 60%);pointer-events:none}
 .achievements-section h2{font-size:22px;font-weight:800;color:#fff;margin-bottom:28px;text-align:center;position:relative;z-index:1}
@@ -126,7 +130,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
 .btn-download .dl-icon{font-weight:900;font-size:11px;background:rgba(255,255,255,.18);padding:2px 5px;border-radius:3px;margin-left:2px}
 
 /* === Needs Box === */
-.needs-box{background:#fff;border-radius:18px;padding:30px 32px;margin-bottom:36px;border:1.5px solid #E0E8F0;box-shadow:0 4px 20px rgba(27,58,92,.06);opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.needs-box{background:#fff;border-radius:18px;padding:30px 32px;margin-bottom:36px;border:1.5px solid #E0E8F0;box-shadow:0 4px 20px rgba(27,58,92,.06);transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
 .needs-box.visible{opacity:1;transform:translateY(0)}
 .needs-box h2{font-size:20px;font-weight:800;color:var(--primary);margin-bottom:20px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:8px}
 .needs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
@@ -147,6 +151,48 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
 /* === Animations === */
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 
+
+.mvs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.mv{display:flex;flex-direction:column;background:linear-gradient(160deg,#1B2A4A,#0f1a2e);color:#fff;border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 8px 30px rgba(15,26,46,.22);transition:transform .25s ease,box-shadow .25s ease}
+.mv:hover{transform:translateY(-5px);box-shadow:0 18px 44px rgba(15,26,46,.32)}
+.mv-ph{position:relative;aspect-ratio:16/10;overflow:hidden}
+.mv-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+.mv-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#1B2A4A 0%,rgba(27,42,74,.55) 24%,rgba(27,42,74,0) 55%)}
+.mv-n{position:absolute;z-index:1;top:14px;right:14px;width:42px;height:42px;border-radius:50%;background:var(--mva);color:#0f1a2e;display:flex;align-items:center;justify-content:center;font:900 20px Heebo,sans-serif}
+.mv-k{position:absolute;z-index:1;bottom:8px;right:20px;color:var(--mva);font:800 17px Heebo,sans-serif}
+.mv-b{padding:8px 20px 20px;display:flex;flex-direction:column;flex:1;text-align:right}
+.mv h3{font:800 24px/1.25 Heebo,sans-serif;color:#fff;margin:0 0 12px}
+.mv-num{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.mv-num b{font:900 42px/1 Heebo,sans-serif;color:var(--mva);white-space:nowrap}
+.mv-num span{font-size:15px;line-height:1.35;color:rgba(255,255,255,.88)}
+.mv p{font-size:16px;line-height:1.55;color:rgba(255,255,255,.82);margin:0 0 16px}
+.mv-f{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;font:700 15px Heebo,sans-serif}
+.mv-s{background:rgba(255,255,255,.13);border-radius:50px;padding:5px 13px;font-size:14px;color:#fff}
+.mv-go{color:var(--mva)}
+.mv-w{margin-top:22px;flex-direction:row;align-items:center;gap:26px;padding:26px 30px;color:#fff;background:linear-gradient(120deg,#0b5f58,#1B2A4A 70%)}
+.mv-w>b{font:900 92px/1 Heebo,sans-serif;color:var(--mva);flex:0 0 auto}
+.mv-w .mv-k{position:static;display:block;margin-bottom:2px}.mv-w h3{margin-bottom:4px}.mv-w small{display:block;font:700 16px/1.4 Heebo,sans-serif;color:#fff;margin-bottom:8px}
+.mv-w p{margin-bottom:12px;max-width:760px}.mv-w>div{flex:1;text-align:right}.mv-w .mv-f{justify-content:flex-start;gap:18px;flex-wrap:wrap}
+@media(max-width:1080px){.mvs{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.mvs{grid-template-columns:1fr;gap:20px}.mv-w{flex-direction:column;align-items:stretch;gap:8px;padding:22px 20px;margin-top:20px}.mv-w>div{flex:none}.mv-w>b{font-size:72px}.mv h3{font-size:26px}.mv-num b{font-size:46px}.mv-ph{aspect-ratio:16/9}}
+
+.jump{position:sticky;top:0;z-index:20;background:#0F2640;overflow-x:auto;white-space:nowrap;display:flex;gap:8px;padding:10px 16px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.jump::-webkit-scrollbar{display:none}
+.jump a{color:#fff;text-decoration:none;font-size:15px;font-weight:600;padding:9px 16px;border-radius:50px;background:rgba(255,255,255,.12);flex:0 0 auto}
+.jump a:first-child{background:var(--accent);color:#14213b}
+@media(min-width:900px){.jump{justify-content:center}}
+[id]{scroll-margin-top:64px}
+.flag{margin-bottom:48px}.flag-h{text-align:center;margin-bottom:24px}.flag-h h2{font-size:30px;font-weight:900;color:var(--primary)}.flag-h p{color:#4C5A6B;font-size:17px;line-height:1.55;max-width:620px;margin:6px auto 0}
+.header-center p{opacity:.92}.header-meta{opacity:.9}.logo-emblem{background:#fff;border-radius:14px;width:112px;height:auto;padding:8px;box-shadow:none}.logo-emblem img{height:auto;object-fit:contain}
+.btn-off{background:#F3F4F6;color:#5b6470;border:1.5px dashed #B8C2CE;cursor:default}.btn-off:hover{opacity:1;transform:none}
+.btn-lock{background:#FFF8E8;color:#7A5410;border:1.5px solid #E9CE94;font-weight:700}
+.share{background:linear-gradient(135deg,#0F2640,#2A5A8C);border-radius:18px;padding:30px;color:#fff;margin-bottom:36px;text-align:center}.share h2{font-size:24px;font-weight:900;margin-bottom:8px}.share p{font-size:17px;line-height:1.55;opacity:.92;max-width:560px;margin:0 auto 18px}.share a{display:inline-block;background:var(--accent);color:#14213b;font-weight:800;padding:13px 26px;border-radius:50px;text-decoration:none;margin:4px}
+.share a.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+.stat-src{text-align:center;font-size:13.5px;color:#5b6470;margin:-26px 0 36px;line-height:1.5}
+.why-line,.need-item p,.section-count,.footer-info{color:#4C5A6B}.need-tag-critical{color:#8A5200}.need-tag-blocker{color:#A93226}
+.status-live{color:#12603C}.status-plan{color:#7A5410}.status-infra{color:#8F4700}.card-updated{opacity:1}
+.stat-label{color:rgba(255,255,255,.88)}.achievement-content p{color:rgba(255,255,255,.85)}.card-header p{opacity:.92}
+
 /* === Responsive === */
 @media(max-width:768px){
   .header-top{flex-direction:column;text-align:center;padding:20px;gap:12px}
@@ -154,14 +200,22 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
   .logo-emblem{width:54px;height:54px}
   .header-center h1{font-size:23px}
   .projects-grid{grid-template-columns:1fr}
-  .hero-stats{flex-direction:column;gap:12px;padding:24px 20px}
-  .stat{border-left:none;border-bottom:1px solid rgba(255,255,255,.12);padding:12px 0}
-  .stat:last-child{border-bottom:none}
-  .stat-value{font-size:30px}
+  .main{padding:22px 16px}
+  .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px}
+  .stat{border-left:none;background:rgba(255,255,255,.08);border-radius:12px;padding:14px 8px}
+  .stat:last-child{grid-column:1/-1}
+  .stat-value{font-size:36px}.stat-label{font-size:15px;line-height:1.35}
+  .stat-src{margin:-26px 0 30px}
+  .flag-h h2{font-size:27px}.section-title{font-size:23px}.section-count{font-size:15px}.section-header{flex-wrap:wrap;gap:6px 12px}
+  .card-header{padding:18px}.card-header h3{font-size:19px;line-height:1.35}.card-header p{font-size:15.5px}.card-body{padding:18px}
+  .status-badge{font-size:14px;align-self:flex-start}.metric-chip{font-size:14.5px}.why-line{font-size:15.5px}.card-updated{font-size:13px}
+  .achievements-section{padding:26px 16px}.achievements-grid{grid-template-columns:1fr;gap:12px}.achievement-item{padding:16px}.achievement-content h4{font-size:17px}.achievement-content p{font-size:15px}
+  .needs-box{padding:22px 16px}.need-item h4{font-size:17px}.need-item p{font-size:15.5px}.need-tag{font-size:14px}.footer-info{font-size:15px;line-height:1.6}
   .needs-grid{grid-template-columns:1fr}
   .project-card{margin:0}
-  .card-actions{flex-direction:column}
-  .btn{width:100%;justify-content:center}
+  .card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .btn,.btn-secondary,.btn-download{width:100%;justify-content:center;min-height:46px;font-size:15px;padding:8px 6px;text-align:center}
+  .card-actions .btn-live,.card-actions .btn-lock,.card-actions .btn-off{grid-column:1/-1}
   .metric-chip[data-tip]:hover::after{display:none}
   .metric-chip[data-tip]:hover::before{display:none}
 }
@@ -173,47 +227,74 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
 <header class="site-header" role="banner">
   <div class="header-top">
     <div class="logo-area">
-      <div class="logo-emblem"><img src="html/btl-logo.png" alt="לוגו המוסד לביטוח לאומי" onerror="this.src='btl-logo.png'"></div>
+      <div class="logo-emblem"><img src="assets/logos/btl.png" alt="לוגו המוסד לביטוח לאומי" width="240" height="111"></div>
     </div>
     <div class="header-center">
-      <h1>פרויקטי AI — מינהל גמלאות</h1>
-      <p>כלים דיגיטליים מבוססי בינה מלאכותית לשיפור מיצוי זכויות ושירות לאזרח</p>
+      <h1>שדרוג מערכת ההפעלה הלאומית</h1>
+      <p>מהלכים לאומיים וכלים מבוססי בינה מלאכותית, לשיפור מיצוי זכויות ושירות לאזרח</p>
     </div>
-    <div class="header-meta"><div>אביעד יצחקי</div><div>מינהל גמלאות, ביטוח לאומי</div><div>מאי 2026</div></div>
+    <div class="header-meta"><div><strong>אביעד יצחקי</strong></div><div>ראש פיתוח, שותפויות ובינה מלאכותית</div><div>מינהל הגמלאות, ביטוח לאומי</div><div>אתר אישי, אינו אתר רשמי</div></div>
   </div>
   <div class="color-bar" aria-hidden="true"></div>
 </header>
+<nav class="jump" aria-label="קפיצה לחלקי העמוד"><a href="#flagships">מהלכי הדגל</a><a href="#tools">הכלים</a><a href="#strategy">מהלכים אסטרטגיים</a><a href="#training">הכשרות AI</a><a href="#wins">הישגים</a><a href="https://avi1840.github.io/AVIAD1840.github.io/">האתר האישי</a><a href="https://capabilitystate.org/">המאמרים</a></nav>
 
 <main id="main-content" class="main" role="main">
 
   <!-- ═══ Hero Stats ═══ -->
   <div class="hero-stats" role="region" aria-label="מספרים מרכזיים">
     <div class="stat stat-live">
-      <div class="stat-value" data-count="12">0</div>
+      <div class="stat-value" data-count="12">12</div>
       <div class="stat-label">כלים חיים באוויר <span class="pulse-dot" aria-hidden="true"></span></div>
     </div>
     <div class="stat">
-      <div class="stat-value" data-count="17">0</div>
-      <div class="stat-label">פרויקטי AI פעילים</div>
+      <div class="stat-value" data-count="17">17</div>
+      <div class="stat-label">פרויקטי AI ודיגיטל</div>
     </div>
     <div class="stat">
-      <div class="stat-value" data-count="10" data-suffix="M">0</div>
-      <div class="stat-label">אזרחים מקבלי שירות</div>
+      <div class="stat-value" data-count="10" data-suffix="M">10<span class="stat-suffix">M</span></div>
+      <div class="stat-label">תושבים שהביטוח הלאומי משרת</div>
     </div>
     <div class="stat">
-      <div class="stat-value" data-count="170" data-suffix="B">0</div>
-      <div class="stat-label">₪ תקציב שנתי</div>
+      <div class="stat-value" data-count="170" data-suffix="B">170<span class="stat-suffix">B</span></div>
+      <div class="stat-label">₪ תשלומי גמלאות בשנה</div>
     </div>
     <div class="stat">
-      <div class="stat-value" data-count="98">0</div>
-      <div class="stat-label">הטבות מונגשות</div>
+      <div class="stat-value" data-count="100" data-suffix="+">100<span class="stat-suffix">+</span></div>
+      <div class="stat-label">זכויות והטבות במאגר אחד</div>
     </div>
   </div>
 
+  <p class="stat-src">2 מהכלים נפתחים עם קוד גישה. היקף הגמלאות: תקציב הביטוח הלאומי לשנת 2025.</p>
+
+  <!-- ═══ מהלכי הדגל ═══ -->
+  <div class="flag" id="flagships">
+    <div class="flag-h"><h2>מהלכי הדגל</h2><p>שלושה מהלכים שמשנים את המערכת, ותשתית אחת של נתונים ו-AI שמחזיקה אותם. לחיצה פותחת את הסיפור המלא.</p></div>
+    <div class="mvs">
+          <a class="mv" href="forum.html">
+            <div class="mv-ph"><img src="assets/vision.jpg" alt="אביעד יצחקי מציג את חזון 2030, האדם במרכז, בכנס מקצועי" loading="lazy"><span class="mv-n">1</span><span class="mv-k">שיתוף פעולה</span></div>
+            <div class="mv-b"><h3>פורום בר"ק</h3><div class="mv-num"><b>12</b><span>משרדי ממשלה וארגונים</span></div><p>בריאות, ביטוח לאומי, רווחה, רשויות וקופות חולים מתכננים יחד את היערכות המדינה להזדקנות.</p><div class="mv-f"><span class="mv-s">פעיל</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
+          </a>
+          <a class="mv" href="reform.html">
+            <div class="mv-ph"><img src="assets/stage.jpg" alt="אביעד יצחקי מציג את חלוקת האחריות בין משרדי הממשלה בתחום האזרחים הוותיקים" loading="lazy"><span class="mv-n">2</span><span class="mv-k">ביזור סמכויות</span></div>
+            <div class="mv-b"><h3>רפורמת ביזור הסמכויות</h3><div class="mv-num"><b>256</b><span>רשויות מקומיות</span></div><p>ההחלטה איזה שירות לתת לאזרחים ותיקים עברה מהמשרד בירושלים אל הרשות שמכירה אותם.</p><div class="mv-f"><span class="mv-s">יושם ארצית</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
+          </a>
+          <a class="mv" href="basket.html">
+            <div class="mv-ph"><img src="assets/conference.jpg" alt="אביעד יצחקי מציג את תקציב המדינה לאזרחים ותיקים בכנס AgeTech" loading="lazy"><span class="mv-n">3</span><span class="mv-k">האדם במרכז</span></div>
+            <div class="mv-b"><h3>הסל האישי</h3><div class="mv-num"><b>342</b><span>אזרחים ותיקים החלו בפיילוט</span></div><p>במקום שירות אחיד, אדם מבוגר בוחר עם מלווה את מה שיעזור לו להישאר עצמאי.</p><div class="mv-f"><span class="mv-s">פיילוט שטח</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
+          </a>
+          <a class="mv" href="nursing.html">
+            <div class="mv-ph"><img src="assets/speaking.jpg" alt="אביעד יצחקי מרצה בכנס AgeTech Innovation" loading="lazy"><span class="mv-n">4</span><span class="mv-k">נתונים ו-AI</span></div>
+            <div class="mv-b"><h3>סיכום תביעות סיעוד</h3><div class="mv-num"><b>240</b><span>תיקים בפיילוט השטח</span></div><p>AI קורא את התיק הרפואי ומכין סיכום ברור. הפקיד והאחות בודקים ומחליטים.</p><div class="mv-f"><span class="mv-s">פיילוט שטח</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
+          </a>
+        </div>
+        <a class="mv mv-w" href="magen.html"><b>21</b><div><span class="mv-k">איפה זה התחיל</span><h3>מגן זהב</h3><small>פרויקטים לאומיים לאזרחים ותיקים, בקורונה</small><p>21 פרויקטים שהובלתי בקורונה, מהמיפוי ועד הסל שהגיע הביתה, ותקציב שמומש במלואו. משם צמחו התקציב הגמיש, האופטימיזציה והעבודה על נתונים משותפים.</p><div class="mv-f"><span class="mv-s">פעל ארצית, 2020 עד 2022</span><span class="mv-go">לסיפור המלא &larr;</span></div></div></a>
+  </div>
+
   <!-- ═══ כלים טכנולוגיים ═══ -->
-  <div class="section-header">
+  <div class="section-header" id="tools">
     <span class="section-title">🖥 כלים טכנולוגיים</span>
-    <span class="section-count">6 כלים — כולם חיים באוויר</span>
+    <span class="section-count">6 כלים לאזרח, לפקיד ולמנהל</span>
   </div>
   <div class="projects-grid">
 
@@ -221,18 +302,18 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <div class="project-card">
       <div class="card-header">
         <h3>📊 דשבורד פערי גמלאות ברשויות</h3>
-        <p>תמונת מצב ארצית של פערי מיצוי גמלאות — 257 רשויות, 9 גמלאות, 339 ישובים</p>
+        <p>תמונת מצב ארצית של פערי מיצוי גמלאות - 257 רשויות, 9 גמלאות, 339 ישובים</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-live"><span class="pulse-dot"></span> חי באוויר</div>
+        <div class="status-badge status-pilot">◉ אב-טיפוס עובד</div>
         <div class="card-metrics">
           <div class="metric-chip" data-tip="כל הרשויות המקומיות בישראל"><span>257</span> רשויות</div>
           <div class="metric-chip" data-tip="נכות, סיעוד, ילד נכה, ניידות, אבטלה ועוד"><span>9</span> גמלאות</div>
           <div class="metric-chip" data-tip="נתונים מנורמלים לאוכלוסייה"><span>339</span> ישובים</div>
         </div>
-        <div class="why-line">לראשונה — תמונת מצב ארצית אחת של כל פערי הגמלאות</div>
+        <div class="why-line">לראשונה - תמונת מצב ארצית אחת של כל פערי הגמלאות</div>
         <div class="card-actions">
-          <a href="https://avi1840.github.io/btl-projects-2026/tools/dashboard-gamlaut/" target="_blank" class="btn btn-live">🟢 כלי חי</a>
+          <a href="https://avi1840.github.io/btl-projects-2026/tools/dashboard-gamlaut/" target="_blank" class="btn btn-lock">🔒 כניסה עם קוד גישה</a>
           <a href="html/dashboard-gamlaut.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
           <a href="html/infographics/dashboard-gamlaut.html" target="_blank" class="btn btn-secondary">📊 אינפוגרפיקה</a>
           <a href="word/03-dashboard-gamlaut.html" class="btn btn-download"><span class="dl-icon">W</span> Word</a>
@@ -244,17 +325,17 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <!-- 2. ארנק -->
     <div class="project-card">
       <div class="card-header">
-        <h3>👛 ארנק זכויות — מצפן ההטבות</h3>
-        <p>מיצוי זכויות 360 בכל הממשלה — ONE GOV — רשימת זכויות אישית לכל אזרח</p>
+        <h3>👛 ארנק זכויות - מצפן ההטבות</h3>
+        <p>מיצוי זכויות 360 בכל הממשלה - ONE GOV - רשימת זכויות אישית לכל אזרח</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-live"><span class="pulse-dot"></span> חי באוויר</div>
+        <div class="status-badge status-live"><span class="pulse-dot"></span> פתוח לציבור</div>
         <div class="card-metrics">
-          <div class="metric-chip" data-tip="מאגר מלא — כל הטבות ביטוח לאומי"><span>98</span>/98 הטבות</div>
+          <div class="metric-chip" data-tip="זכויות והטבות במאגר"><span>100+</span> זכויות והטבות</div>
           <div class="metric-chip" data-tip="בריאות, סיעוד, נכות, ילדים ועוד"><span>8</span> קטגוריות</div>
           <div class="metric-chip" data-tip="סוגי גמלה מסוננים ומסווגים"><span>13</span> קצבאות</div>
         </div>
-        <div class="why-line">כל אזרח מקבל תמונה שלמה של מה שמגיע לו — לפי הפרופיל שלו</div>
+        <div class="why-line">כל אזרח מקבל תמונה שלמה של מה שמגיע לו - לפי הפרופיל שלו</div>
         <div class="card-actions">
           <a href="https://avi1840.github.io/btl-projects-2026/tools/arnak-zchuyot/" target="_blank" class="btn btn-live">🟢 כלי חי</a>
           <a href="html/arnak-zchuyot.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
@@ -268,18 +349,18 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <!-- 3. ועדות -->
     <div class="project-card" data-repo="vaadot-refuiyot">
       <div class="card-header">
-        <h3>🏥 ועדות רפואיות — צ'קליסט מסמכים חכם</h3>
-        <p>הכנה מושלמת לוועדה רפואית — מותאם אישית לסוג הוועדה</p>
+        <h3>🏥 ועדות רפואיות - צ'קליסט מסמכים חכם</h3>
+        <p>הכנה מושלמת לוועדה רפואית - מותאם אישית לסוג הוועדה</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-live"><span class="pulse-dot"></span> חי באוויר</div>
+        <div class="status-badge status-mvp">◉ אב-טיפוס</div>
         <div class="card-metrics">
           <div class="metric-chip" data-tip="נכות כללית, נפגעי עבודה, ילד, סיעוד, אובדן כושר, שירותים מיוחדים"><span>6</span> סוגי ועדות</div>
           <div class="metric-chip" data-tip="מותאם לסוג הוועדה הספציפי">צ'קליסט חכם</div>
         </div>
         <div class="why-line">אזרח שמגיע מוכן = פחות דחיות, פחות תסכול, פחות עלויות</div>
         <div class="card-actions">
-          <a href="https://avi1840.github.io/vaadot-refuiyot/" target="_blank" class="btn btn-live">🟢 כלי חי</a>
+          <span class="btn btn-off">ההדגמה לא זמינה כרגע</span>
           <a href="html/vaadot-refuiyot.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
           <a href="html/infographics/vaadot-refuiyot.html" target="_blank" class="btn btn-secondary">📊 אינפוגרפיקה</a>
           <a href="word/05-vaadot-refuiyot.html" class="btn btn-download"><span class="dl-icon">W</span> Word</a>
@@ -292,16 +373,16 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <div class="project-card" data-repo="mitzui-360">
       <div class="card-header">
         <h3>🎯 מיצוי זכויות 360</h3>
-        <p>כלי AI לסיוע לאזרח במצבי משבר — זיהוי כל הזכויות הרלוונטיות תוך 30 שניות</p>
+        <p>כלי AI לסיוע לאזרח במצבי משבר - זיהוי כל הזכויות הרלוונטיות תוך 30 שניות</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-live"><span class="pulse-dot"></span> חי באוויר</div>
+        <div class="status-badge status-pilot">◉ אב-טיפוס, פתוח להדגמה</div>
         <div class="card-metrics">
           <div class="metric-chip" data-tip="ותיק, הורה לילד נכה, אלמנה, חד-הורי, עולה, נפגע עבודה, הבטחת הכנסה"><span>7</span> תרחישים</div>
-          <div class="metric-chip" data-tip="כל הטבות ביטוח לאומי"><span>98</span> הטבות</div>
+          <div class="metric-chip" data-tip="הטבות במאגר"><span>100+</span> הטבות</div>
           <div class="metric-chip" data-tip="תוצאה מלאה + תסריט שיחה"><span>30"</span> לתוצאה</div>
         </div>
-        <div class="why-line">כלי לסיוע לאזרח במצבי משבר — מזהה כל זכות רלוונטית</div>
+        <div class="why-line">כלי לסיוע לאזרח במצבי משבר - מזהה כל זכות רלוונטית</div>
         <div class="card-actions">
           <a href="https://avi1840.github.io/mitzui-360/" target="_blank" class="btn btn-live">🟢 כלי חי</a>
           <a href="html/mitzui-360.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
@@ -315,8 +396,8 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <!-- 5. מחשבון -->
     <div class="project-card">
       <div class="card-header">
-        <h3>🧮 מחשבון גמלאות — כפל וסעיף 320</h3>
-        <p>כלי לסיוע לאזרח בבחירה מורכבת — חישוב אוטומטי של זכאות לכפל גמלאות</p>
+        <h3>🧮 מחשבון גמלאות - כפל וסעיף 320</h3>
+        <p>כלי לסיוע לאזרח בבחירה מורכבת - חישוב אוטומטי של זכאות לכפל גמלאות</p>
       </div>
       <div class="card-body">
         <div class="status-badge status-live"><span class="pulse-dot"></span> חי באוויר</div>
@@ -325,7 +406,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
           <div class="metric-chip" data-tip="תוצאה תוך שניות">חישוב מיידי</div>
           <div class="metric-chip" data-tip="נימוק משפטי לכל תוצאה">הסבר מפורט</div>
         </div>
-        <div class="why-line">מתן כלי לסיוע לאזרח בבחירה מורכבת — חישוב מיידי עם נימוק</div>
+        <div class="why-line">מתן כלי לסיוע לאזרח בבחירה מורכבת - חישוב מיידי עם נימוק</div>
         <div class="card-actions">
           <a href="https://avi1840.github.io/btl-projects-2026/tools/machshevon-kefel--ZOSH/" target="_blank" class="btn btn-live">🟢 כלי חי</a>
           <a href="html/machshevon-kefel.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
@@ -340,16 +421,16 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <div class="project-card" data-repo="nursing-helper">
       <div class="card-header">
         <h3>♿ הנגשת בחירה ומיצוי זכויות בסיעוד</h3>
-        <p>כלי לבחירת שירותים ומיצוי זכויות ל-390 אלף זכאי סיעוד</p>
+        <p>כלי לבחירת שירותים ומיצוי זכויות לזכאי סיעוד</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-live"><span class="pulse-dot"></span> חי באוויר</div>
+        <div class="status-badge status-pilot">◉ הדגמה, לא מזינים פרטים אמיתיים</div>
         <div class="card-metrics">
-          <div class="metric-chip" data-tip="כל מקבלי גמלת סיעוד"><span>390K</span> זכאים</div>
-          <div class="metric-chip" data-tip="תקן הנגישות הישראלי — תאימות מלאה">תקן 5568</div>
+          <div class="metric-chip" data-tip="כל מקבלי גמלת סיעוד">כ-<span>410K</span> זכאים</div>
+          <div class="metric-chip" data-tip="תקן הנגישות הישראלי - תאימות מלאה">תקן 5568</div>
           <div class="metric-chip" data-tip="ממשק מודולרי ומותאם">React</div>
         </div>
-        <div class="why-line">390K זכאים — כלי לבחירת שירותים ומיצוי מלא של זכויות</div>
+        <div class="why-line">כ-410 אלף זכאים בישראל - כלי לבחירת שירותים ומיצוי מלא של זכויות</div>
         <div class="card-actions">
           <a href="https://avi1840.github.io/nursing-helper/" target="_blank" class="btn btn-live">🟢 כלי חי</a>
           <a href="html/nursing-helper.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
@@ -363,9 +444,9 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
   </div>
 
   <!-- ═══ מהלכים אסטרטגיים ═══ -->
-  <div class="section-header">
+  <div class="section-header" id="strategy">
     <span class="section-title">🧭 מהלכים אסטרטגיים</span>
-    <span class="section-count">9 מהלכים</span>
+    <span class="section-count">8 מהלכים</span>
   </div>
   <div class="projects-grid">
 
@@ -373,17 +454,18 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <div class="project-card">
       <div class="card-header">
         <h3>🤖 סיכום תביעה בסיעוד</h3>
-        <p>AI לסיכום אוטומטי של תיקי תביעה — מ-1.7 מיליון מסמכים לתמונה ברורה</p>
+        <p>AI קורא את התיק הרפואי ומכין סיכום ברור עם הפניה למקור. אדם בודק ומחליט</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-infra">● תשתית ארגונית אושרה — POC</div>
+        <div class="status-badge status-live"><span class="pulse-dot"></span> פיילוט שטח בסניפים</div>
         <div class="card-metrics">
-          <div class="metric-chip" data-tip="מספר תביעות סיעוד בשנה"><span>450K</span> תביעות/שנה</div>
-          <div class="metric-chip" data-tip="מסמכים שנסרקים ומסוכמים"><span>1.7M</span> מסמכים</div>
-          <div class="metric-chip" data-tip="חיסכון בשעות עבודה ידנית">עשרות אלפי שעות</div>
+          <div class="metric-chip" data-tip="תיקים בפיילוט השטח, סוף 2026"><span>240</span> תיקים</div>
+          <div class="metric-chip" data-tip="סניפי הביטוח הלאומי בפיילוט"><span>6</span> סניפים</div>
+          <div class="metric-chip" data-tip="סבב הבקרה הרביעי של יועצות הסיעוד, לפני השטח">איכות <span>4.54</span>/5 בבקרה</div>
         </div>
-        <div class="why-line">450K תביעות, 1.7M מסמכים — עשרות אלפי שעות חיסכון פוטנציאלי</div>
+        <div class="why-line">בישראל מוגשות כ-430 אלף תביעות סיעוד בשנה. כל דקה שנחסכת בקריאה חוזרת לאזרח</div>
         <div class="card-actions">
+          <a href="nursing.html" class="btn btn-live">הסיפור המלא</a>
           <a href="html/bot-siud.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
           <a href="html/infographics/bot-siud.html" target="_blank" class="btn btn-secondary">📊 אינפוגרפיקה</a>
           <a href="word/06-bot-siud.html" class="btn btn-download"><span class="dl-icon">W</span> Word</a>
@@ -394,18 +476,18 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <!-- 9. המקפצה -->
     <div class="project-card" data-repo="hamakfetza1">
       <div class="card-header">
-        <h3>🚀 המקפצה — כיפת ברזל תעסוקתית</h3>
-        <p>אסטרטגיה לאומית בין-משרדית — תעסוקת אוכלוסיות בסיכון בעידן AI</p>
+        <h3>🚀 המקפצה - כיפת ברזל תעסוקתית</h3>
+        <p>אסטרטגיה לאומית בין-משרדית - תעסוקת אוכלוסיות בסיכון בעידן AI</p>
       </div>
       <div class="card-body">
         <div class="status-badge status-live"><span class="pulse-dot"></span> אתר חי</div>
         <div class="status-badge status-pilot">◉ לקראת אישור בהיגוי</div>
         <div class="card-metrics">
-          <div class="metric-chip" data-tip="תקציב מאושר"><span>999K</span> ₪</div>
-          <div class="metric-chip" data-tip="אזרחים בפיילוט"><span>500</span> אזרחים</div>
+          <div class="metric-chip" data-tip="תקציב הפיילוט המתוכנן"><span>999K</span> ₪</div>
+          <div class="metric-chip" data-tip="אזרחים בפיילוט המתוכנן"><span>500</span> אזרחים</div>
           <div class="metric-chip" data-tip="מסלולי הכשרה"><span>3</span> מסלולים</div>
         </div>
-        <div class="why-line">מהלך בין-משרדי — כיפת ברזל תעסוקתית בעידן AI</div>
+        <div class="why-line">מהלך בין-משרדי - כיפת ברזל תעסוקתית בעידן AI</div>
         <div class="card-actions">
           <a href="https://avi1840.github.io/hamakfetza1/" target="_blank" class="btn btn-live">🟢 אתר חי</a>
           <a href="html/hamakpetza.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
@@ -418,20 +500,21 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <!-- 10. סל אישי -->
     <div class="project-card" data-repo="SAL-ISHI-SIUD">
       <div class="card-header">
-        <h3>🧺 סל שירותי הזדקנות מיטבית — שדרוג מערכת הפעלה</h3>
-        <p>ממודל שעות טיפול למודל סל שירותים שימור תפקוד — מארקטפלייס, ארנק דיגיטלי, סבסוד מותאם, פרואקטיבי</p>
+        <h3>🧺 סל שירותי הזדקנות מיטבית - שדרוג מערכת הפעלה</h3>
+        <p>ממודל שעות טיפול למודל סל שירותים שימור תפקוד - מארקטפלייס, ארנק דיגיטלי, סבסוד מותאם, פרואקטיבי</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-live"><span class="pulse-dot"></span> פיילוט פעיל — פסגת זאב</div>
+        <div class="status-badge status-live"><span class="pulse-dot"></span> פיילוט פעיל בירושלים</div>
         <div class="card-metrics">
-          <div class="metric-chip" data-tip="משתתפים בפיילוט פסגת זאב — ~12 חודשים"><span>286</span> משתתפים</div>
-          <div class="metric-chip" data-tip="זכאי סיעוד רמות 1-3 — יעד הרחבה"><span>220K</span> זכאים</div>
+          <div class="metric-chip" data-tip="משתתפים פעילים, 30.7.2026"><span>286</span> פעילים</div>
+          <div class="metric-chip" data-tip="אזרחים שהחלו בפיילוט, 30.7.2026"><span>342</span> התחילו</div>
           <div class="metric-chip" data-tip="שירותי מניעה, תפקוד, חוסן, טכנולוגיה ובית"><span>18</span> שירותים</div>
           <div class="metric-chip" data-tip="ספקי שירות בפריסה ארצית"><span>21</span> ספקים</div>
         </div>
-        <div class="why-line">מלווה חברתית מנהלת 65+ לקוחות עם פעולות ממוינות לפי דחיפות — לא רשימת לקוחות. אזרח בוחר שירותים מארנק דיגיטלי אישי</div>
+        <div class="why-line">מלווה חברתית מנהלת 65+ לקוחות עם פעולות ממוינות לפי דחיפות - לא רשימת לקוחות. אזרח בוחר שירותים מארנק דיגיטלי אישי</div>
         <div class="card-actions">
-          <a href="https://libi-landing.vercel.app" target="_blank" class="btn btn-live">🟢 LIBI — מערכת סל אישי</a>
+          <a href="basket.html" class="btn btn-live">הסיפור המלא</a>
+          <a href="https://libi-landing.vercel.app" target="_blank" class="btn btn-live">🟢 LIBI - מערכת סל אישי</a>
           <a href="https://avi1840.github.io/sal-ishi-v2/" target="_blank" class="btn btn-live">🟢 ממשק מתאמת v2</a>
           <a href="https://elder-glide-watch.lovable.app" target="_blank" class="btn btn-secondary">📊 דשבורד התדרדרות</a>
           <a href="html/sal-ishi-decisions.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
@@ -446,7 +529,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <div class="project-card">
       <div class="card-header">
         <h3>🧠 עוזר אישי חכם לאזרח</h3>
-        <p>אייג'נט AI לליווי פרואקטיבי באתגרי החיים — MVP ראשון: אלמנות בזקנה</p>
+        <p>אייג'נט AI לליווי פרואקטיבי באתגרי החיים - MVP ראשון: אלמנות בזקנה</p>
       </div>
       <div class="card-body">
         <div class="status-badge status-mvp">◉ MVP בזקנה</div>
@@ -455,7 +538,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
           <div class="metric-chip" data-tip="ערוץ תקשורת נגיש">WhatsApp</div>
           <div class="metric-chip" data-tip="תשתית מוכחת לליווי אישי">TailorPath</div>
         </div>
-        <div class="why-line">אייג'נט AI לליווי אזרחים באתגרי החיים — MVP ראשון באלמנות בזקנה</div>
+        <div class="why-line">אייג'נט AI לליווי אזרחים באתגרי החיים - MVP ראשון באלמנות בזקנה</div>
         <div class="card-actions">
           <a href="html/ozer-ishi.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
           <a href="html/infographics/ozer-ishi.html" target="_blank" class="btn btn-secondary">📊 אינפוגרפיקה</a>
@@ -467,17 +550,17 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <!-- 12. פורטל -->
     <div class="project-card">
       <div class="card-header">
-        <h3>🌐 פורטל גמלאות 2.0 — מגדלור הידע</h3>
-        <p>בוטים חכמים על חוזרים ותדריכים, חיפוש AI — שלב ב'</p>
+        <h3>🌐 פורטל גמלאות 2.0 - מגדלור הידע</h3>
+        <p>בוטים חכמים על חוזרים ותדריכים, חיפוש AI - שלב ב'</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-dev">◔ שלב ב' — בוטים</div>
+        <div class="status-badge status-dev">◔ שלב ב' - בוטים</div>
         <div class="card-metrics">
           <div class="metric-chip" data-tip="דפי תוכן מקצועי"><span>1,500+</span> דפים</div>
           <div class="metric-chip" data-tip="כלים מוטמעים בפורטל"><span>123</span> כלים</div>
           <div class="metric-chip" data-tip="שביעות רצון משתמשים"><span>9.5</span>/10 UX</div>
         </div>
-        <div class="why-line">4,500 עובדים מחפשים מידע מקצועי — ברגע, לא בדקות</div>
+        <div class="why-line">4,500 עובדים מחפשים מידע מקצועי - ברגע, לא בדקות</div>
         <div class="card-actions">
           <a href="html/portal-v2.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
           <a href="html/infographics/portal-gamlaut.html" target="_blank" class="btn btn-secondary">📊 אינפוגרפיקה</a>
@@ -489,17 +572,17 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <!-- 13. מבחני הכנסות -->
     <div class="project-card">
       <div class="card-header">
-        <h3>🏛 מערכת לאומית — מבחני הכנסות</h3>
-        <p>העברת נתונים דיגיטלית מביטוח לאומי לגופי ממשלה — ASK ONCE, באישור המבוטח</p>
+        <h3>🏛 מערכת לאומית - מבחני הכנסות</h3>
+        <p>העברת נתונים דיגיטלית מביטוח לאומי לגופי ממשלה - ASK ONCE, באישור המבוטח</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-plan">◇ לקראת אישור — מערך הדיגיטל</div>
+        <div class="status-badge status-plan">◇ לקראת אישור - מערך הדיגיטל</div>
         <div class="card-metrics">
           <div class="metric-chip" data-tip="זכויות ושירותים עם מבחני הכנסה"><span>70+</span> זכויות</div>
           <div class="metric-chip" data-tip="משרדי ממשלה מעורבים"><span>15</span> משרדים</div>
           <div class="metric-chip" data-tip="היקף שירותים שנתי"><span>10B</span> ₪</div>
         </div>
-        <div class="why-line">350+ דרישות מסמכים, 125K השמות בשנה — מערכת אחת במקום מאות אלפי אישורים פיזיים</div>
+        <div class="why-line">350+ דרישות מסמכים, 125K השמות בשנה - מערכת אחת במקום מאות אלפי אישורים פיזיים</div>
         <div class="card-actions">
           <a href="html/mivhnei-hachnasot.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
           <a href="html/infographics/mivhnei-hachnasot.html" target="_blank" class="btn btn-secondary">📊 אינפוגרפיקה</a>
@@ -512,19 +595,19 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <div class="project-card">
       <div class="card-header">
         <h3>🔬 ניהול שירות ותובנה אסטרטגית</h3>
-        <p>AI Data Agent שהופך מיליוני פניות שירות גולמיות לתובנות ניהוליות — Zero-Touch, Gemini Enterprise</p>
+        <p>AI Data Agent שהופך מיליוני פניות שירות גולמיות לתובנות ניהוליות - Zero-Touch, Gemini Enterprise</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-approved"><span class="pulse-dot"></span> POC הושלם בהצלחה — לקראת פיילוט</div>
+        <div class="status-badge status-approved"><span class="pulse-dot"></span> POC הושלם בהצלחה - לקראת פיילוט</div>
         <div class="card-metrics">
-          <div class="metric-chip" data-tip="פניות ציבור (מפ&quot;צ) — 4.2 מיליון בשנה"><span>4.2M</span> מפ"צ/שנה</div>
-          <div class="metric-chip" data-tip="פניות פנים-ארגוניות (קש&quot;ב) — 5.6 מיליון בשנה"><span>5.6M</span> קש"ב/שנה</div>
-          <div class="metric-chip" data-tip="Failure Demand — זיהוי פניות חוזרות + Root Cause">מדד ביקוש כשל</div>
+          <div class="metric-chip" data-tip="פניות ציבור (מפ&quot;צ) - 4.2 מיליון בשנה"><span>4.2M</span> מפ"צ/שנה</div>
+          <div class="metric-chip" data-tip="פניות פנים-ארגוניות (קש&quot;ב) - 5.6 מיליון בשנה"><span>5.6M</span> קש"ב/שנה</div>
+          <div class="metric-chip" data-tip="Failure Demand - זיהוי פניות חוזרות + Root Cause">מדד ביקוש כשל</div>
           <div class="metric-chip" data-tip="זיהוי נקודות כאב מרכזיות של האזרח מול המערכת">מדד כאב אזרח</div>
         </div>
-        <div class="why-line">דאטה תפעולי כלוא בטקסטים חופשיים — המערכת ממירה אותו לדוחות עומק אוטומטיים למנהלות אגפים, מזהה אנומליות ומונעת משברים לפני שהם מתפתחים</div>
+        <div class="why-line">דאטה תפעולי כלוא בטקסטים חופשיים - המערכת ממירה אותו לדוחות עומק אוטומטיים למנהלות אגפים, מזהה אנומליות ומונעת משברים לפני שהם מתפתחים</div>
         <div class="card-actions">
-          <a href="https://avi1840.github.io/btl-projects-2026/tools/btl-insight-hub/" target="_blank" class="btn btn-live">🟢 כלי חי</a>
+          <a href="https://avi1840.github.io/btl-projects-2026/tools/btl-insight-hub/" target="_blank" class="btn btn-lock">🔒 כניסה עם קוד גישה</a>
           <a href="html/mokad-sherut.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
           <a href="html/infographics/strategic-insight.html" target="_blank" class="btn btn-secondary">📊 אינפוגרפיקה</a>
           
@@ -535,20 +618,20 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <!-- 15. ניידות -->
     <div class="project-card" data-repo="mobility-rules-engine">
       <div class="card-header">
-        <h3>⚖️ מנוע זכויות ניידות — מחוזרים למערכת</h3>
-        <p>כלי תומך החלטה מבוסס כללים לאגף הניידות — Rules-as-Code | Explainable AI | Policy Engine</p>
+        <h3>⚖️ מנוע זכויות ניידות - מחוזרים למערכת</h3>
+        <p>כלי תומך החלטה מבוסס כללים לאגף הניידות - Rules-as-Code | Explainable AI | Policy Engine</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-pilot">◉ MVP בפיתוח — תחום ניידות</div>
+        <div class="status-badge status-pilot">◉ MVP בפיתוח - תחום ניידות</div>
         <div class="card-metrics">
-          <div class="metric-chip" data-tip="הסכם ניידות, תיקון 24, חוזרים, פסקי דין, חוות דעת — הכל מקודד"><span>14</span> מקורות מקצועיים</div>
+          <div class="metric-chip" data-tip="הסכם ניידות, תיקון 24, חוזרים, פסקי דין, חוות דעת - הכל מקודד"><span>14</span> מקורות מקצועיים</div>
           <div class="metric-chip" data-tip="המלצה + הנמקה בעברית + ציטוט משפטי מדויק + רמת ודאות">החלטה מנומקת</div>
-          <div class="metric-chip" data-tip="דטרמיניסטי, מוסבר, ניתן לביקורת — ללא קופסה שחורה">Explainable AI</div>
+          <div class="metric-chip" data-tip="דטרמיניסטי, מוסבר, ניתן לביקורת - ללא קופסה שחורה">Explainable AI</div>
           <div class="metric-chip" data-tip="אותה שיטה ניתנת להרחבה לנכות, סיעוד, הבטחת הכנסה וכל תחום נוסף">סקלביליות רוחבית</div>
         </div>
-        <div class="why-line">פקיד לא צריך לזכור אלפי חוזרים — הוא מזין נתונים ומקבל המלצה עם ציטוט מדויק, שביל ביקורת מלא ורמת ודאות</div>
+        <div class="why-line">פקיד לא צריך לזכור אלפי חוזרים - הוא מזין נתונים ומקבל המלצה עם ציטוט מדויק, שביל ביקורת מלא ורמת ודאות</div>
         <div class="card-actions">
-          <a href="https://avi1840.github.io/mobility-rules-engine/" target="_blank" class="btn btn-live">🟢 כלי חי</a>
+          <a href="https://avi1840.github.io/mobility-rules-engine/" target="_blank" class="btn btn-live">🟢 להדגמה</a>
           <a href="html/mobility-onepager.html" target="_blank" class="btn btn-primary">📄 One Pager</a>
           <a href="html/infographic-mobility.html" target="_blank" class="btn btn-secondary">📊 אינפוגרפיקה</a>
           <a href="https://github.com/AVI1840/mobility-rules-engine" target="_blank" class="btn btn-secondary">💻 GitHub</a>
@@ -559,7 +642,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
   </div>
 
   <!-- ═══ הכשרות AI ═══ -->
-  <div class="section-header">
+  <div class="section-header" id="training">
     <span class="section-title">🎓 הכשרות AI</span>
     <span class="section-count">2 פרויקטים</span>
   </div>
@@ -578,7 +661,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
           <div class="metric-chip" data-tip="כלים ליישום מיידי">כלים מעשיים</div>
           <div class="metric-chip" data-tip="תכנים מתעדכנים שוטף">תכנים עדכניים</div>
         </div>
-        <div class="why-line">הנגשת AI לכל עובד ציבורי — לא רק לטכנולוגיים</div>
+        <div class="why-line">הנגשת AI לכל עובד ציבורי - לא רק לטכנולוגיים</div>
         <div class="card-actions">
           <a href="https://avi1840.github.io/ai-academy/" target="_blank" class="btn btn-live">🟢 אתר חי</a>
           <a href="https://github.com/AVI1840/ai-academy" target="_blank" class="btn btn-secondary">💻 GitHub</a>
@@ -590,17 +673,18 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
     <div class="project-card">
       <div class="card-header">
         <h3>⚡ הכשרת 30 מאיצי AI באגפים</h3>
-        <p>שדרוג תהליכי עבודה בארגון — 30 מנהלים, 40 בוטים עובדים, 4 מיומנויות</p>
+        <p>שדרוג תהליכי עבודה בארגון - כ-30 מנהלים, כ-40 אבות-טיפוס, 4 מיומנויות</p>
       </div>
       <div class="card-body">
         <div class="status-badge status-pilot">◉ בפיילוט</div>
         <div class="card-metrics">
           <div class="metric-chip" data-tip="מנהלים מכל אגפי המינהל"><span>30</span> מנהלים</div>
-          <div class="metric-chip" data-tip="בוטים פעילים שנבנו בהכשרה"><span>40</span> בוטים</div>
+          <div class="metric-chip" data-tip="אבות-טיפוס שנבנו בהכשרה, בקירוב"><span>40</span> אבות-טיפוס</div>
           <div class="metric-chip" data-tip="4 מיומנויות AI ליבה ב-4 שעות">4×4</div>
         </div>
-        <div class="why-line">30 מנהלים בנו 40 בוטים עובדים — שדרוג תהליכי עבודה בארגון</div>
+        <div class="why-line">כ-30 מנהלים בנו בעצמם כ-40 אבות-טיפוס - שדרוג תהליכי עבודה בארגון</div>
         <div class="card-actions">
+          <a href="replicate.html" class="btn btn-primary">איך עושים את זה אצלכם</a>
         </div>
       </div>
     </div>
@@ -610,26 +694,26 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
   <!-- ═══ חירום ═══ -->
   <div class="section-header">
     <span class="section-title">🚨 כלי חירום</span>
-    <span class="section-count">1 כלי — מבצע שאגת הארי</span>
+    <span class="section-count">1 כלי - מבצע שאגת הארי</span>
   </div>
   <div class="projects-grid">
 
     <!-- מחשבון חלת לחירום -->
     <div class="project-card" data-repo="shaagat-haari-app">
       <div class="card-header">
-        <h3>🚨 מחשבון חל"ת חירום — מבצע שאגת הארי</h3>
-        <p>שאלון דינמי לבדיקת זכאות לדמי אבטלה בחל"ת חירום — כל 7 ההקלות מהחוזר, תשובה ברורה ומסמכים נדרשים</p>
+        <h3>🚨 מחשבון חל"ת חירום - מבצע שאגת הארי</h3>
+        <p>שאלון דינמי לבדיקת זכאות לדמי אבטלה בחל"ת חירום - כל 7 ההקלות מהחוזר, תשובה ברורה ומסמכים נדרשים</p>
       </div>
       <div class="card-body">
-        <div class="status-badge status-live"><span class="pulse-dot"></span> חי באוויר</div>
+        <div class="status-badge status-approved">✓ פעל בחירום, 28.2 עד 14.4.2026</div>
         <div class="card-metrics">
           <div class="metric-chip" data-tip="קיצור חל"ת, אכשרה מופחתת, ביטול ימי המתנה, מפונים, חיילים משוחררים, עצמאיים ועוד"><span>7</span> הקלות חוזר</div>
-          <div class="metric-chip" data-tip="עץ החלטות דטרמיניסטי — 100% מבוסס חוזר, ללא AI">מנוע חוקים</div>
+          <div class="metric-chip" data-tip="עץ החלטות דטרמיניסטי - 100% מבוסס חוזר, ללא AI">מנוע חוקים</div>
           <div class="metric-chip" data-tip="מותאם מלא למובייל">📱 מובייל</div>
         </div>
-        <div class="why-line">עשרות אלפי מובטלים בחל"ת צריכים לדעת אם הם זכאים ומה לעשות — הכלי מנגיש את החוק בשפה פשוטה</div>
+        <div class="why-line">מובטלים בחל"ת היו צריכים לדעת אם הם זכאים ומה לעשות - הכלי הנגיש את החוק בשפה פשוטה</div>
         <div class="card-actions">
-          <a href="https://shaagat-haari-app-2jmy.vercel.app/chalat" target="_blank" class="btn btn-live">🟢 כלי חי</a>
+          <a href="https://shaagat-haari-app-2jmy.vercel.app/chalat" target="_blank" class="btn btn-live">לכלי</a>
           <a href="https://github.com/AVI1840/shaagat-haari-app" target="_blank" class="btn btn-secondary">💻 GitHub</a>
         </div>
       </div>
@@ -638,8 +722,8 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
   </div>
 
   <!-- ═══ הישגים מרכזיים ═══ -->
-  <div class="achievements-section">
-    <h2>🏆 הישגים מרכזיים — <span>מה כבר קרה</span></h2>
+  <div class="achievements-section" id="wins">
+    <h2>🏆 הישגים מרכזיים - <span>מה כבר קרה</span></h2>
     <div class="achievements-grid">
 
       <div class="achievement-item">
@@ -647,16 +731,16 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
         <div class="achievement-content">
           <span class="achievement-number">12</span>
           <h4>כלים חיים באוויר</h4>
-          <p>12 כלי AI פעילים ונגישים — דשבורד, ארנק, ועדות, מיצוי, מחשבון, סיעוד, סל אישי, LIBI, המקפצה, אקדמייה, מנוע ניידות, חל"ת חירום</p>
+          <p>דשבורד, ארנק, מיצוי, מחשבון, סיעוד, סל אישי, LIBI, מצפן, המקפצה, אקדמיה, מנוע ניידות וחל"ת חירום. חלקם פתוחים לציבור וחלקם אבות-טיפוס</p>
         </div>
       </div>
 
       <div class="achievement-item">
         <div class="achievement-icon achievement-icon-gold">📊</div>
         <div class="achievement-content">
-          <span class="achievement-number">98/98</span>
-          <h4>הטבות מונגשות במאגר</h4>
-          <p>כיסוי מלא של כל הטבות ביטוח לאומי — מידע, קריטריונים ותרחישים</p>
+          <span class="achievement-number">100+</span>
+          <h4>זכויות והטבות במאגר אחד</h4>
+          <p>ארנק הזכויות: מידע, קריטריונים ותרחישים, לפי הפרופיל של האזרח</p>
         </div>
       </div>
 
@@ -665,16 +749,16 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
         <div class="achievement-content">
           <span class="achievement-number">257</span>
           <h4>רשויות מקומיות ממופות</h4>
-          <p>דשבורד ארצי ראשון מסוגו — פערי מיצוי ב-9 גמלאות לכל רשות</p>
+          <p>דשבורד ארצי ראשון מסוגו - פערי מיצוי ב-9 גמלאות לכל רשות</p>
         </div>
       </div>
 
       <div class="achievement-item">
         <div class="achievement-icon achievement-icon-green">♿</div>
         <div class="achievement-content">
-          <span class="achievement-number">390K</span>
-          <h4>זכאי סיעוד מונגשים</h4>
-          <p>כלי בחירת שירותים ומיצוי זכויות — נגיש לכל מקבלי גמלת סיעוד</p>
+          <span class="achievement-number">410K</span>
+          <h4>זכאי סיעוד, הקהל שלנו</h4>
+          <p>בקירוב. כלי לבחירת שירותים ומיצוי זכויות, שנבנה בשבילם לפי תקן הנגישות</p>
         </div>
       </div>
 
@@ -682,17 +766,17 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
         <div class="achievement-icon achievement-icon-gold">⚡</div>
         <div class="achievement-content">
           <span class="achievement-number">40</span>
-          <h4>בוטים נבנו בהכשרה</h4>
-          <p>30 מנהלים באגפי המינהל בנו 40 בוטים עובדים — 4 מיומנויות, 4 שעות</p>
+          <h4>אבות-טיפוס נבנו בהכשרה</h4>
+          <p>כ-30 מנהלים באגפי המינהל בנו אותם בעצמם - 4 מיומנויות, 4 שעות</p>
         </div>
       </div>
 
       <div class="achievement-item">
         <div class="achievement-icon achievement-icon-blue">✅</div>
         <div class="achievement-content">
-          <span class="achievement-number">POC</span>
-          <h4>בוט סיכום תביעה — אושר</h4>
-          <p>תשתית ארגונית אושרה — MVP מוכן לעיבוד 450K תביעות ו-1.7M מסמכים</p>
+          <span class="achievement-number">240</span>
+          <h4>תיקים בפיילוט סיכום תביעה</h4>
+          <p>התשתית הארגונית אושרה, והכלי עבר מבדיקות איכות לעבודה ב-6 סניפים</p>
         </div>
       </div>
 
@@ -700,8 +784,8 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
         <div class="achievement-icon achievement-icon-gold">🔬</div>
         <div class="achievement-content">
           <span class="achievement-number">9.8M</span>
-          <h4>פניות מנותחות — מצפן תובנות</h4>
-          <p>POC הושלם בהצלחה — 4.2M פניות ציבור + 5.6M פניות פנים מומרות לתובנות ניהוליות</p>
+          <h4>פניות מנותחות - מצפן תובנות</h4>
+          <p>POC הושלם בהצלחה - 4.2M פניות ציבור + 5.6M פניות פנים מומרות לתובנות ניהוליות</p>
         </div>
       </div>
 
@@ -711,10 +795,11 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
   <!-- ═══ מה נדרש לשלב הבא ═══ -->
   <div class="needs-box">
     <h2>🔑 מה נדרש לשלב הבא</h2>
+    <p style="font-size:14px;color:#5b6470;margin:-8px 0 16px">תמונת מצב ממאי 2026</p>
     <div class="needs-grid">
       <div class="need-item need-item-done">
         <h4>🤖 רישיון AI ארגוני</h4>
-        <p>Gemini Enterprise מופעל — מצפן תובנות עובד. נדרש הרחבה לפרויקטים נוספים (סיכום תביעה, מיצוי 360).</p>
+        <p>Gemini Enterprise מופעל - מצפן תובנות עובד. נדרש הרחבה לפרויקטים נוספים (סיכום תביעה, מיצוי 360).</p>
         <span class="need-tag need-tag-ready">✅ הושג חלקית</span>
       </div>
       <div class="need-item">
@@ -729,7 +814,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
       </div>
       <div class="need-item need-item-done">
         <h4>👥 פיילוט עם משתמשים</h4>
-        <p>12 כלים חיים באוויר — פיילוטים פעילים עם פקידים ואזרחים. סל אישי: 286 משתתפים ~12 חודשים.</p>
+        <p>12 כלים חיים באוויר - פיילוטים פעילים עם פקידים ואזרחים. סל אישי: 286 משתתפים פעילים.</p>
         <span class="need-tag need-tag-ready">✅ מתקיים</span>
       </div>
       <div class="need-item">
@@ -739,16 +824,23 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
       </div>
       <div class="need-item">
         <h4>📋 ולידציה מקצועית</h4>
-        <p>מנוע ניידות ומצפן תובנות דורשים אימות מול מומחי תוכן — ולידציה על מקרים היסטוריים.</p>
+        <p>מנוע ניידות ומצפן תובנות דורשים אימות מול מומחי תוכן - ולידציה על מקרים היסטוריים.</p>
         <span class="need-tag need-tag-critical">קריטי לדיוק</span>
       </div>
     </div>
   </div>
 
+  <div class="share">
+    <h2>עובדים על בעיה דומה?</h2>
+    <p>ריכזתי חמישה דפוסים שאפשר לקחת למשרד, לרשות או לקופה, עם מה שצריך לפני שמתחילים.</p>
+    <a href="replicate.html">לדפוסים לשכפול</a><a class="o" href="https://avi1840.github.io/AVIAD1840.github.io/#contact">דברו איתי</a>
+  </div>
+
   <!-- Footer -->
   <div class="footer-info" id="footer-trigger" style="cursor:default;user-select:none">
-    <strong>אביעד יצחקי</strong> | מוביל AI, מינהל גמלאות | ביטוח לאומי | מאי 2026 | 12 כלים חיים באוויר | פותח לשיפור שירות האזרח
-    <div style="margin-top:6px;font-size:11px;opacity:.5">עדכון אחרון: 13.05.2026</div>
+    <strong>אביעד יצחקי</strong> | ראש פיתוח, שותפויות ובינה מלאכותית, מינהל הגמלאות | פותח לשיפור שירות האזרח
+    <div style="margin-top:6px">אתר אישי של אביעד יצחקי. אינו אתר רשמי של המוסד לביטוח לאומי, והדברים בו הם על דעת הכותב. האתר אינו מכיל מידע על מבוטחים.</div>
+    <div style="margin-top:6px;font-size:13px">עדכון אחרון: דצמבר 2026</div>
   </div>
 
   <!-- Hidden Dashboard Access -->
@@ -759,21 +851,6 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
 
 <script>
 (function(){
-  // === Auto-count live tools ===
-  (function() {
-    var liveCount = document.querySelectorAll('.status-badge.status-live').length;
-    // Update hero stat — floor at 12
-    var heroStat = document.querySelector('.stat-live .stat-value[data-count]');
-    if (heroStat) heroStat.setAttribute('data-count', Math.max(liveCount, 12));
-    // Update section count text
-    var secCount = document.querySelector('.section-count');
-    if (secCount && secCount.textContent.includes('כולם חיים באוויר')) {
-      var techLive = document.querySelectorAll('.projects-grid .status-badge.status-live').length;
-      var techOnly = document.querySelectorAll('.projects-grid:first-of-type .status-badge.status-live').length;
-      secCount.textContent = (techOnly || techLive || 6) + ' כלים — כולם חיים באוויר';
-    }
-  })();
-
   // === Auto-update dates from GitHub ===
   (function() {
     var cards = document.querySelectorAll('.project-card[data-repo]');
@@ -811,12 +888,8 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
         var progress = Math.min(elapsed / duration, 1);
         var eased = 1 - Math.pow(1 - progress, 4);
         var current = Math.round(eased * target);
-        if (suffix === 'M') {
-          el.innerHTML = current + '<span class="stat-suffix">M</span>';
-        } else if (suffix === 'B') {
-          el.innerHTML = current + '<span class="stat-suffix">B</span>';
-        } else if (suffix === 'K') {
-          el.innerHTML = current + '<span class="stat-suffix">K</span>';
+        if (suffix) {
+          el.innerHTML = current + '<span class="stat-suffix">' + suffix + '</span>';
         } else {
           el.textContent = current.toLocaleString('he-IL');
         }
