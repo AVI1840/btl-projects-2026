@@ -159,17 +159,6 @@ body { font-family: 'Heebo', Arial, sans-serif; background: var(--light); color:
       </div>
     </div>
 
-    <div class="card card-next">
-      <div class="card-head"><span class="card-icon">🏗️</span><span class="card-title">מה נדרש ממערך הדיגיטל</span></div>
-      <p class="card-text">
-        ✅ <strong>תשתית נימבוס</strong> — ענן ממשלתי לאחסון ועיבוד 10M פניות (קול + טקסט)<br>
-        ✅ <strong>אינטגרציה</strong> — חיבור ורינט + מפ"צים + דאטה בייס לפלטפורמה אחת<br>
-        ✅ <strong>כלי AI/NLP</strong> — ניתוח שפה טבעית בעברית, עיבוד מידע לא מובנה<br>
-        ✅ <strong>ממשק BI</strong> — דשבורד תובנות לאגפים מקצועיים ולהנהלה<br><br>
-        <strong>פיילוט:</strong> פניות בכתב — אבטלה + הבטחת הכנסה | אין חסמים רגולטוריים — הדאטה קיים
-      </p>
-    </div>
-
   </div>
 
   <footer class="footer">
@@ -284,7 +273,7 @@ async function sendToSheet(text, category, severity) {
     return true;
   } catch { return false; }
 }
-async async function fbSubmit(){
+async function fbSubmit(){
   var pro={r:ratings.pro,t:document.getElementById('txt-pro').value.trim()};
   var proc={r:ratings.proc,t:document.getElementById('txt-proc').value.trim()};
   var des={r:ratings.des,t:document.getElementById('txt-des').value.trim()};
