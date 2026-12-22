@@ -3,26 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ארנק זכויות — מצפן הטבות | מינהל גמלאות | ביטוח לאומי</title>
+<title>ארנק זכויות - מצפן הטבות | מינהל גמלאות | ביטוח לאומי</title>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root { --primary: #1B3A5C; --secondary: #2A5A8C; --accent: #E8A020; --light: #F0F4F8; --text: #1A2332; --muted: #6B7A8D; --danger: #8B1A1A; --danger-light: #FDE8E5; }
+:root { --primary: #1B3A5C; --secondary: #2A5A8C; --accent: #E8A020; --light: #F0F4F8; --text: #1A2332; --muted: #6B7A8D; --danger: #1B3A5C; --danger-light: #FDE8E5; }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: 'Heebo', Arial, sans-serif; background: var(--light); color: var(--text); direction: rtl; }
 
-/* NO-GO Banner */
-.nogo-banner {
-  background: var(--danger);
-  color: white;
-  padding: 10px 36px;
-  font-size: 13px;
-  font-weight: 600;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
 
-.page { max-width: 860px; margin: 28px auto; background: white; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 28px rgba(139,26,26,0.25); }
+.page { max-width: 860px; margin: 28px auto; background: white; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 28px rgba(27,58,92,0.2); }
 .header { background: var(--danger); color: white; padding: 26px 36px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 20px; }
 .logo-block { display: flex; align-items: center; gap: 12px; }
 .logo-circle { width: 50px; height: 50px; background: rgba(255,255,255,0.15); border: 2px solid rgba(255,255,255,0.4); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; }
@@ -31,8 +20,8 @@ body { font-family: 'Heebo', Arial, sans-serif; background: var(--light); color:
 .title-block { text-align: center; }
 .project-title { font-size: 25px; font-weight: 900; }
 .project-sub { font-size: 13px; opacity: 0.8; margin-top: 4px; }
-.badge-nogo { background: rgba(255,255,255,0.15); border: 2px solid rgba(255,200,200,0.6); padding: 7px 14px; border-radius: 10px; font-size: 11px; font-weight: 700; color: #FFB0B0; text-align: center; line-height: 1.5; }
-.bar { height: 5px; background: linear-gradient(90deg, #C0392B, #8B1A1A, #5A0A0A); }
+.badge-live { background: rgba(255,255,255,0.15); border: 2px solid rgba(255,255,255,0.5); padding: 7px 14px; border-radius: 10px; font-size: 11px; font-weight: 700; color: #FFFFFF; text-align: center; line-height: 1.5; }
+.bar { height: 5px; background: linear-gradient(90deg, #2E86AB, #1B3A5C, #10243A); }
 
 .content { padding: 26px 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .card { padding: 18px 20px; border-radius: 10px; border: 1.5px solid #E0EAF4; }
@@ -54,7 +43,7 @@ body { font-family: 'Heebo', Arial, sans-serif; background: var(--light); color:
   display: flex; align-items: center; gap: 5px;
 }
 .pill-done { background: #D8F5E8; color: #1A7A4E; }
-.pill-todo { background: #FDE8E5; color: #8B1A1A; }
+.pill-todo { background: #FDE8E5; color: #1B3A5C; }
 .pill-days { background: #FFF3D8; color: #8B5A00; }
 
 .metrics-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 14px; }
@@ -71,7 +60,7 @@ body { font-family: 'Heebo', Arial, sans-serif; background: var(--light); color:
 .footer { background: var(--danger); color: white; padding: 14px 36px; display: flex; align-items: center; justify-content: space-between; font-size: 12.5px; }
 .footer-contact { opacity: 0.85; line-height: 1.5; }
 .footer-right { display: flex; align-items: center; gap: 14px; }
-.live-btn { background: #FFB0B0; color: var(--danger); padding: 7px 18px; border-radius: 20px; font-weight: 700; text-decoration: none; font-size: 11px; font-family: 'Heebo', Arial, sans-serif; display: inline-flex; align-items: center; gap: 5px; }
+.live-btn { background: #FFFFFF; color: var(--danger); padding: 7px 18px; border-radius: 20px; font-weight: 700; text-decoration: none; font-size: 11px; font-family: 'Heebo', Arial, sans-serif; display: inline-flex; align-items: center; gap: 5px; }
 .qr { width: 56px; height: 56px; border: 2px solid rgba(255,255,255,0.5); border-radius: 6px; }
 .back-link { font-size: 12px; opacity: 0.7; color: white; text-decoration: none; }
 
@@ -105,16 +94,11 @@ textarea.fb-txt:focus { outline: none; border-color: var(--secondary); }
 .fb-export { width: 100%; margin-top: 14px; background: var(--secondary); color: white; border: none; padding: 10px; border-radius: 8px; font-family: 'Heebo', Arial, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; }
 .fb-email { width: 100%; margin-top: 8px; background: #EEF5FF; color: var(--secondary); border: 1.5px solid #B8D0E8; padding: 9px; border-radius: 8px; font-family: 'Heebo', Arial, sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; text-decoration: none; display: block; text-align: center; }
 
-@media print { body { background: white; } .page { margin: 0; box-shadow: none; border-radius: 0; max-width: 100%; } .fb-btn, .fb-panel, .fb-overlay, .nogo-banner { display: none !important; } }
+@media print { body { background: white; } .page { margin: 0; box-shadow: none; border-radius: 0; max-width: 100%; } .fb-btn, .fb-panel, .fb-overlay { display: none !important; } }
 </style>
 </head>
 <body>
 
-<div style="max-width:860px;margin:28px auto 0;">
-  <div class="nogo-banner">
-    ⚠️ <strong>סטטוס: NO-GO לפרודקשן</strong> — דיוק 51% (50 מתוך 98 הטבות). הכלי מוצג לצרכי הצגה והבנת הפוטנציאל בלבד. יש תוכנית תיקון ברורה.
-  </div>
-</div>
 
 <div class="page">
   <header class="header">
@@ -123,10 +107,10 @@ textarea.fb-txt:focus { outline: none; border-color: var(--secondary); }
       <div class="logo-label"><strong>ביטוח לאומי</strong>מינהל גמלאות</div>
     </div>
     <div class="title-block">
-      <div class="project-title">👛 ארנק זכויות — מצפן הטבות</div>
-      <div class="project-sub">רשימת זכויות אישית מותאמת לכל אזרח — לפי פרופיל חיים</div>
+      <div class="project-title">👛 ארנק זכויות - מצפן הטבות</div>
+      <div class="project-sub">רשימת זכויות אישית מותאמת לכל אזרח - לפי פרופיל חיים</div>
     </div>
-    <div class="badge-nogo">⚠ NO-GO<br>בתיקון</div>
+    <div class="badge-live">פתוח<br>לציבור</div>
   </header>
   <div class="bar"></div>
 
@@ -134,60 +118,31 @@ textarea.fb-txt:focus { outline: none; border-color: var(--secondary); }
     <div class="card card-problem">
       <div class="card-head"><span class="card-icon">🎯</span><span class="card-title">הבעיה</span></div>
       <p class="card-text">
-        אזרחים לא יודעים מה מגיע להם. המידע על <strong>98 הטבות ביטוח לאומי</strong> מפוזר בין אתרים, חוזרים ונהלים. אין "מקום אחד" שכל אזרח יכול לפנות אליו ולקבל תמונה שלמה של מה שמגיע לו — לפי הפרופיל האישי שלו.
+        אזרחים לא יודעים מה מגיע להם. המידע על <strong>יותר מ-100 זכויות והטבות</strong> מפוזר בין אתרים, חוזרים ונהלים. אין "מקום אחד" שכל אזרח יכול לפנות אליו ולקבל תמונה שלמה של מה שמגיע לו - לפי הפרופיל האישי שלו.
       </p>
     </div>
     <div class="card card-solution">
-      <div class="card-head"><span class="card-icon">💡</span><span class="card-title">הפתרון (הפוטנציאל)</span></div>
+      <div class="card-head"><span class="card-icon">💡</span><span class="card-title">הפתרון</span></div>
       <p class="card-text">
-        ממשק אזרח ידידותי שמנחה בשאלות פשוטות ומייצר <strong>"ארנק זכויות" אישי</strong> עם כל ההטבות הרלוונטיות. מבוסס React + Framer Motion. הדמו קיים ומציג את הפוטנציאל — אך טרם מוכן לפרודקשן.
+        ממשק אזרח ידידותי שמנחה בשאלות פשוטות ומייצר <strong>"ארנק זכויות" אישי</strong> עם כל ההטבות הרלוונטיות. הכלי פתוח לציבור.
       </p>
     </div>
     <div class="card-metrics card">
-      <div class="card-head"><span class="card-icon">📊</span><span class="card-title">מצב נוכחי ותוכנית תיקון</span></div>
-      <div class="metrics-row">
-        <div class="metric-box">
-          <div class="metric-val">50<span style="font-size:16px">/98</span></div>
-          <div class="metric-sub">⚠ חסרות 48 הטבות</div>
-          <div class="metric-desc">כיסוי הטבות נוכחי</div>
-        </div>
-        <div class="metric-box">
-          <div class="metric-val">3–5</div>
-          <div class="metric-sub" style="color:#8B5A00">ימי עבודה</div>
-          <div class="metric-desc">עד לגרסה מלאה</div>
-        </div>
-        <div class="metric-box">
-          <div class="metric-val">9</div>
-          <div class="metric-sub" style="color:#8B1A1A">בעיות UX</div>
-          <div class="metric-desc">מזוהות ומתועדות</div>
-        </div>
-      </div>
-      <div class="status-track">
-        <span class="status-pill pill-done">✅ ממשק אזרח מלא</span>
-        <span class="status-pill pill-done">✅ ארכיטקטורה נכונה</span>
-        <span class="status-pill pill-todo">⚠ 48 הטבות חסרות</span>
-        <span class="status-pill pill-todo">⚠ לוגיקת זכאות חלקית</span>
-        <span class="status-pill pill-days">⏱ 3–5 ימי עבודה לתיקון</span>
-      </div>
+      <div class="card-head"><span class="card-icon">📊</span><span class="card-title">מה יש בכלי</span></div>
+      <div class="metrics-row"><div class="metric-box"><div class="metric-val">100+</div><div class="metric-desc">זכויות והטבות במאגר</div></div><div class="metric-box"><div class="metric-val">8</div><div class="metric-desc">קטגוריות</div></div><div class="metric-box"><div class="metric-val">13</div><div class="metric-desc">קצבאות</div></div></div>
     </div>
     <div class="card card-next">
-      <div class="card-head"><span class="card-icon">🚀</span><span class="card-title">שלב הבא — תוכנית תיקון ברורה</span></div>
-      <p class="card-text"><strong>3–5 ימי עבודה ממוקדים להשלמה:</strong></p>
-      <ul class="action-list">
-        <li>📋 השלמת 48 הטבות חסרות עם לוגיקת זכאות מלאה</li>
-        <li>🔧 תיקון 9 בעיות UX מזוהות</li>
-        <li>✅ אימות תוצאות מול מאגר הידע הרשמי</li>
-        <li>🚀 לאחר השלמה — פיילוט ציבורי מבוקר</li>
-      </ul>
+      <div class="card-head"><span class="card-icon">🚀</span><span class="card-title">הכיוון</span></div>
+      <p class="card-text">מיצוי זכויות 360 בכל הממשלה, ONE GOV: רשימת זכויות אישית לכל אזרח.</p>
     </div>
   </div>
 
   <footer class="footer">
     <div><a href="../" class="back-link">← כל הפרויקטים</a></div>
-    <div class="footer-contact"><strong>אביעד יצחקי</strong> | מוביל פיתוח, שותפויות ו-AI | מינהלי גמלאות, ביטוח לאומי</div>
+    <div class="footer-contact"><strong>אביעד יצחקי</strong> | ראש פיתוח, שותפויות ובינה מלאכותית | מינהלי גמלאות, ביטוח לאומי</div>
     <div class="footer-right">
-      <a href="https://avi1840.github.io/btl-projects-2026/tools/arnak-zchuyot/" target="_blank" class="live-btn">⚠ דמו (לא מלא)</a>
-      <img src="https://api.qrserver.com/v1/create-qr-code/?size=56x56&data=https://avi1840.github.io/btl-projects-2026/tools/arnak-zchuyot/&color=FFFFFF&bgcolor=8B1A1A" alt="QR" class="qr">
+      <a href="https://avi1840.github.io/btl-projects-2026/tools/arnak-zchuyot/" target="_blank" class="live-btn">🔗 כלי חי</a>
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=56x56&data=https://avi1840.github.io/btl-projects-2026/tools/arnak-zchuyot/&color=FFFFFF&bgcolor=1B3A5C" alt="QR" class="qr">
     </div>
   </footer>
 </div>
@@ -196,7 +151,7 @@ textarea.fb-txt:focus { outline: none; border-color: var(--secondary); }
 <div class="fb-overlay" id="fb-overlay" onclick="fbClose()"></div>
 <div class="fb-panel" id="fb-panel">
   <div class="fb-head">
-    <div class="fb-title">💬 משוב לשיפור — ארנק זכויות</div>
+    <div class="fb-title">💬 משוב לשיפור - ארנק זכויות</div>
     <button class="fb-close" onclick="fbClose()">✕</button>
   </div>
   <div class="fb-tabs">
@@ -206,17 +161,17 @@ textarea.fb-txt:focus { outline: none; border-color: var(--secondary); }
     <button class="fb-tab" onclick="fbTab('hist',this)">📋 היסטוריה</button>
   </div>
   <div class="fb-section active" id="fb-pro">
-    <div class="fb-label">תוכן, דיוק מקצועי, רלוונטיות — מה עובד? מה חסר?</div>
+    <div class="fb-label">תוכן, דיוק מקצועי, רלוונטיות - מה עובד? מה חסר?</div>
     <div class="stars" id="stars-pro"><span class="star" data-v="1">★</span><span class="star" data-v="2">★</span><span class="star" data-v="3">★</span><span class="star" data-v="4">★</span><span class="star" data-v="5">★</span></div>
     <textarea class="fb-txt" id="txt-pro" placeholder="אילו הטבות חסרות? מה הפופולרי ביותר? מה הכי קריטי לאזרחים?"></textarea>
   </div>
   <div class="fb-section" id="fb-proc">
-    <div class="fb-label">שילוב בעבודה השוטפת — האם התהליך ברור ונוח?</div>
+    <div class="fb-label">שילוב בעבודה השוטפת - האם התהליך ברור ונוח?</div>
     <div class="stars" id="stars-proc"><span class="star" data-v="1">★</span><span class="star" data-v="2">★</span><span class="star" data-v="3">★</span><span class="star" data-v="4">★</span><span class="star" data-v="5">★</span></div>
     <textarea class="fb-txt" id="txt-proc" placeholder="איך האזרח יגיע לכלי? מה יגרום לו להשתמש בו? מה מעכב?"></textarea>
   </div>
   <div class="fb-section" id="fb-des">
-    <div class="fb-label">חוויית משתמש, בהירות, נגישות — מה ברור ומה מבלבל?</div>
+    <div class="fb-label">חוויית משתמש, בהירות, נגישות - מה ברור ומה מבלבל?</div>
     <div class="stars" id="stars-des"><span class="star" data-v="1">★</span><span class="star" data-v="2">★</span><span class="star" data-v="3">★</span><span class="star" data-v="4">★</span><span class="star" data-v="5">★</span></div>
     <textarea class="fb-txt" id="txt-des" placeholder="האם השאלות ברורות? האם התוצאות קריאות? מה מבלבל?"></textarea>
   </div>
