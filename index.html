@@ -153,6 +153,8 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
 
 
 .fin{margin:22px 0 0;padding:16px 22px;border-radius:14px;background:#E3F6F4;color:#1B2A4A;font-size:18px;line-height:1.5}.fin a{color:#0b6b63;font-weight:700;white-space:nowrap}
+.mv-nav{display:none}.mv{scroll-margin-top:84px}
+@media(max-width:640px){.mv-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 20px}.mv-nav a{display:flex;align-items:center;gap:9px;min-height:52px;padding:8px 12px;border-radius:14px;background:#fff;border:1.5px solid #cfd9e0;color:#1B2A4A;font:700 15.5px/1.25 Heebo,sans-serif;text-decoration:none;text-align:right}.mv-nav b{flex:0 0 26px;height:26px;border-radius:50%;background:#1B2A4A;color:#fff;display:grid;place-items:center;font-size:14px}}
 .mvs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .mv{display:flex;flex-direction:column;background:linear-gradient(160deg,#1B2A4A,#0f1a2e);color:#fff;border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 8px 30px rgba(15,26,46,.22);transition:transform .25s ease,box-shadow .25s ease}
 .mv:hover{transform:translateY(-5px);box-shadow:0 18px 44px rgba(15,26,46,.32)}
@@ -238,7 +240,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
   </div>
   <div class="color-bar" aria-hidden="true"></div>
 </header>
-<nav class="jump" aria-label="קפיצה לחלקי העמוד"><a href="#flagships">מהלכי הדגל</a><a href="#tools">הכלים</a><a href="#strategy">מהלכים אסטרטגיים</a><a href="#training">הכשרות AI</a><a href="#wins">הישגים</a><a href="https://avi1840.github.io/AVIAD1840.github.io/">האתר האישי</a><a href="https://capabilitystate.org/">המאמרים</a></nav>
+<nav class="jump" aria-label="קפיצה לחלקי העמוד"><a href="#flagships">מהלכי הדגל</a><a href="#tools">הכלים</a><a href="#strategy">עוד פרויקטים</a><a href="#training">הכשרות AI</a><a href="#wins">הישגים</a><a href="https://avi1840.github.io/AVIAD1840.github.io/">האתר האישי</a><a href="https://capabilitystate.org/">המאמרים</a></nav>
 
 <main id="main-content" class="main" role="main">
 
@@ -270,23 +272,24 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
 
   <!-- ═══ מהלכי הדגל ═══ -->
   <div class="flag" id="flagships">
-    <div class="flag-h"><h2>מהלכי הדגל</h2><p>שלושה מהלכים שמשנים את המערכת, ותשתית אחת של נתונים ו-AI שמחזיקה אותם. לחיצה פותחת את הסיפור המלא.</p></div>
-    <div class="mvs">
-          <a class="mv" href="forum.html">
+    <div class="flag-h"><h2>ארבעת מהלכי הדגל</h2><p>ארבעה מהלכים שמשנים את המערכת. לחיצה על כל אחד פותחת את הסיפור המלא.</p></div>
+    <nav class="mv-nav" aria-label="ארבעת המהלכים"><a href="#move-1"><b>1</b>פורום בר"ק</a><a href="#move-2"><b>2</b>ביזור סמכויות</a><a href="#move-3"><b>3</b>הסל האישי</a><a href="#move-4"><b>4</b>סיכום תביעות סיעוד</a></nav>
+        <div class="mvs">
+          <a class="mv" id="move-1" href="forum.html">
             <div class="mv-ph"><img src="assets/vision.jpg" alt="אביעד יצחקי מציג את חזון 2030, האדם במרכז, בכנס מקצועי" loading="lazy"><span class="mv-n">1</span><span class="mv-k">שיתוף פעולה</span></div>
             <div class="mv-b"><h3>פורום בר"ק</h3><div class="mv-num"><b>12</b><span>משרדי ממשלה וארגונים</span></div><p>בריאות, ביטוח לאומי, רווחה, רשויות וקופות חולים מתכננים יחד את היערכות המדינה להזדקנות.</p><div class="mv-f"><span class="mv-s">פעיל</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
           </a>
-          <a class="mv" href="reform.html">
+          <a class="mv" id="move-2" href="reform.html">
             <div class="mv-ph"><img src="assets/stage.jpg" alt="אביעד יצחקי מציג את חלוקת האחריות בין משרדי הממשלה בתחום האזרחים הוותיקים" loading="lazy"><span class="mv-n">2</span><span class="mv-k">ביזור סמכויות</span></div>
             <div class="mv-b"><h3>רפורמת ביזור הסמכויות</h3><div class="mv-num"><b>256</b><span>רשויות מקומיות</span></div><p>ההחלטה איזה שירות לתת לאזרחים ותיקים עברה מהמשרד בירושלים אל הרשות שמכירה אותם.</p><div class="mv-f"><span class="mv-s">יושם ארצית</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
           </a>
-          <a class="mv" href="basket.html">
+          <a class="mv" id="move-3" href="basket.html">
             <div class="mv-ph"><img src="assets/conference.jpg" alt="אביעד יצחקי מציג את תקציב המדינה לאזרחים ותיקים בכנס AgeTech" loading="lazy"><span class="mv-n">3</span><span class="mv-k">האדם במרכז</span></div>
             <div class="mv-b"><h3>הסל האישי</h3><div class="mv-num"><b>342</b><span>אזרחים ותיקים החלו בפיילוט</span></div><p>במקום שירות אחיד, אדם מבוגר בוחר עם מלווה את מה שיעזור לו להישאר עצמאי.</p><div class="mv-f"><span class="mv-s">פיילוט שטח</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
           </a>
-          <a class="mv" href="nursing.html">
+          <a class="mv" id="move-4" href="nursing.html">
             <div class="mv-ph"><img src="assets/speaking.jpg" alt="אביעד יצחקי מרצה בכנס AgeTech Innovation" loading="lazy"><span class="mv-n">4</span><span class="mv-k">נתונים ו-AI</span></div>
-            <div class="mv-b"><h3>סיכום תביעות סיעוד</h3><div class="mv-num"><b>240</b><span>תיקים שכבר הוכרעו, בפיילוט השטח</span></div><p>AI קורא את התיק הרפואי ומכין סיכום ברור. הפקיד והאחות בודקים ומחליטים.</p><div class="mv-f"><span class="mv-s">פיילוט שטח</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
+            <div class="mv-b"><h3>סיכום תביעות סיעוד</h3><div class="mv-num"><b>4.54</b><span>מתוך 5, הציון שנתנו אחיות יועצות לסיכומים</span></div><p>משפחה מבקשת עזרה סיעודית ומצרפת עשרות עמודים רפואיים. AI הופך אותם לסיכום ברור, ואדם מחליט.</p><div class="mv-f"><span class="mv-s">פיילוט ב-6 סניפים</span><span class="mv-go">לסיפור המלא &larr;</span></div></div>
           </a>
         </div>
         <a class="mv mv-w" href="magen.html"><b>21</b><div><span class="mv-k">איפה זה התחיל</span><h3>מגן זהב</h3><small>פרויקטים לאומיים לאזרחים ותיקים, בקורונה</small><p>21 פרויקטים שהובלתי בקורונה, מהמיפוי ועד הסל שהגיע הביתה, ותקציב שמומש במלואו. משם צמחו התקציב הגמיש, האופטימיזציה והעבודה על נתונים משותפים.</p><div class="mv-f"><span class="mv-s">פעל ארצית, 2020 עד 2022</span><span class="mv-go">לסיפור המלא &larr;</span></div></div></a>
@@ -447,16 +450,16 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
 
   <!-- ═══ מהלכים אסטרטגיים ═══ -->
   <div class="section-header" id="strategy">
-    <span class="section-title">🧭 מהלכים אסטרטגיים</span>
-    <span class="section-count">8 מהלכים</span>
+    <span class="section-title">🧭 פרויקטים אסטרטגיים</span>
+    <span class="section-count">8 פרויקטים</span>
   </div>
   <div class="projects-grid">
 
     <!-- 8. סיכום תביעה -->
     <div class="project-card">
       <div class="card-header">
-        <h3>🤖 סיכום תביעה בסיעוד</h3>
-        <p>AI קורא את התיק הרפואי ומכין סיכום ברור עם הפניה למקור. אדם בודק ומחליט</p>
+        <h3>🤖 סיכום תביעות סיעוד</h3>
+        <p>עשרות עמודים רפואיים הופכים לסיכום ברור, עם קישור לכל מקור. אדם בודק ומחליט</p>
       </div>
       <div class="card-body">
         <div class="status-badge status-live"><span class="pulse-dot"></span> פיילוט שטח בסניפים</div>
@@ -777,7 +780,7 @@ html,body{overflow-x:hidden;max-width:100vw;-webkit-text-size-adjust:100%}
         <div class="achievement-icon achievement-icon-blue">✅</div>
         <div class="achievement-content">
           <span class="achievement-number">240</span>
-          <h4>תיקים בפיילוט סיכום תביעה</h4>
+          <h4>תיקים בפיילוט סיכום תביעות סיעוד</h4>
           <p>התשתית הארגונית אושרה, והכלי נבדק על תיקים שכבר הוכרעו, ב-6 סניפים</p>
         </div>
       </div>

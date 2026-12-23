@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>בוט סיכום תביעת סיעוד | מינהל גמלאות | ביטוח לאומי</title>
+<title>סיכום תביעות סיעוד | מינהל גמלאות | ביטוח לאומי</title>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -262,8 +262,8 @@ textarea.fb-txt:focus { outline: none; border-color: var(--secondary); }
       <div class="logo-label"><strong>ביטוח לאומי</strong>מינהל גמלאות</div>
     </div>
     <div class="title-block">
-      <div class="project-title">בוט סיכום תביעת סיעוד</div>
-      <div class="project-sub">AI קורא את התיק הרפואי ומכין סיכום ברור עם הפניה למקור. אדם בודק ומחליט</div>
+      <div class="project-title">סיכום תביעות סיעוד</div>
+      <div class="project-sub">עשרות עמודים רפואיים הופכים לסיכום ברור, עם קישור לכל מקור. אדם בודק ומחליט</div>
     </div>
     <div class="badge-block">פיילוט שטח<br>בסניפים</div>
   </header>
@@ -274,14 +274,14 @@ textarea.fb-txt:focus { outline: none; border-color: var(--secondary); }
     <div class="card card-problem">
       <div class="card-head"><span class="card-icon">🎯</span><span class="card-title">האתגר</span></div>
       <p class="card-text">
-        תביעת סיעוד מגיעה עם עשרות עמודים רפואיים. פקיד, מעריכה ואחות קוראים אותם מחדש, כל אחד מהתחלה. מידע חשוב יכול להתפספס, וההחלטה מתעכבת.
+        משפחה מבקשת עזרה סיעודית להורה מבוגר, והתביעה מגיעה עם עשרות עמודים רפואיים. פקיד, מעריכה ואחות קוראים אותם מחדש, כל אחד מהתחלה. מידע חשוב יכול להתפספס, וההחלטה מתעכבת.
       </p>
     </div>
 
     <div class="card card-solution">
       <div class="card-head"><span class="card-icon">💡</span><span class="card-title">הפתרון</span></div>
       <p class="card-text">
-        המערכת מסכמת את התיק לפי הפרמטרים שההחלטה צריכה, ומפנה למקור במסמך. הפקיד מקבל הסבר בשפה פשוטה, והאחות והמעריכה מקבלות פירוט בשפה המקצועית שלהן. <strong>ההחלטה נשארת בידי אדם.</strong>
+        ה-AI מסכם מה קרה, מה המצב היום ומה קשה לאדם לעשות לבד, ומקשר כל ממצא למסמך המקורי. הפקיד מקבל הסבר בשפה פשוטה, והאחות והמעריכה מקבלות פירוט בשפה המקצועית שלהן. <strong>ההחלטה נשארת בידי אדם.</strong> <a href="../nursing.html#example">לדוגמה של לפני ואחרי</a>
       </p>
     </div>
 
@@ -321,7 +321,7 @@ textarea.fb-txt:focus { outline: none; border-color: var(--secondary); }
 
 <div class="fb-panel" id="fb-panel">
   <div class="fb-head">
-    <div class="fb-title">💬 משוב לשיפור - בוט סיכום תביעת סיעוד</div>
+    <div class="fb-title">💬 משוב לשיפור - סיכום תביעות סיעוד</div>
     <button class="fb-close" onclick="fbClose()">✕</button>
   </div>
 
@@ -380,7 +380,7 @@ textarea.fb-txt:focus { outline: none; border-color: var(--secondary); }
 
 <script>
 const FK = 'feedback_bot_siud';
-const APP_NAME = 'בוט סיכום תביעת סיעוד';
+const APP_NAME = 'סיכום תביעות סיעוד';
 const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwD8CMFoP5XoOwRLwK_OxMMOFKF8fS2CRpbJkNdOHjbnJIepkOLzlGrg3GQNGRqbwB6bA/exec';
 const ratings = { pro: 0, proc: 0, des: 0 };
 let activeTab = 'pro';
@@ -481,7 +481,7 @@ function fbExport() {
 function updateEmailLink(list) {
   const text = list.map((e, i) => `פידבק ${i+1} (${e.date}):\nמקצועי: ${e.pro.r}★ ${e.pro.t}\nתהליכי: ${e.proc.r}★ ${e.proc.t}\nעיצובי: ${e.des.r}★ ${e.des.t}`).join('\n\n');
   const link = document.getElementById('fb-email-link');
-  link.href = `mailto:?subject=פידבק - בוט סיכום תביעת סיעוד&body=${encodeURIComponent(text)}`;
+  link.href = `mailto:?subject=פידבק - סיכום תביעות סיעוד&body=${encodeURIComponent(text)}`;
 }
 function updateBadge() {
   const list = JSON.parse(localStorage.getItem(FK) || '[]');
